@@ -74,5 +74,5 @@ Currently developing practical skills in:
 ---
 
 ## 📫 Contact
-- GitHub: [martaa1206](https://github.com/martaa1206)
 - LinkedIn: [Marta Wiecka](https://www.linkedin.com/in/marta-wiecka-262812355/)
+- E-mail: [Marta Wiecka] (martawiecka1234@gmail.com)
