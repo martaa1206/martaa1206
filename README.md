@@ -75,4 +75,4 @@ Currently developing practical skills in:
 
 ## 📫 Contact
 - LinkedIn: [Marta Wiecka](https://www.linkedin.com/in/marta-wiecka-262812355/)
-- E-mail: [Marta Wiecka] (martawiecka1234@gmail.com)
+- E-mail: martawiecka1234@gmail.com
